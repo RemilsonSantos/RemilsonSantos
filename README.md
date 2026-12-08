@@ -4,7 +4,7 @@
 
 <div align="center">
   <img
-    src="./assets/banner.gif"
+    src="./assets/bannergif.gif"
     width="100%"
     alt="Remilson Santos - Desenvolvedor em Formação"
   />
