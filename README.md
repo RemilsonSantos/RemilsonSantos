@@ -35,12 +35,11 @@ Movido por curiosidade, dedicação, café e uma quantidade considerável de lin
 
 <h2 align="center">🤝 Contatos </h2>
 <p align="center">
-<a href="https:/www.linkedin.com/in/remilson-santos"><img align="center" src="./icons/linkedin.png"  width="30" 
+<a href="https://www.linkedin.com/in/remilson-santos"><img align="center" src="./icons/linkedin.png"  width="30" 
   alt="Linkledin"></a>
-  <a href="href=mailto:fbsanttoz@gmail.com"><img align="center" src="./icons/gmail-dark.svg" 
-  width="30" 
-  alt="Linkledin"></a>
-  
+
+<a href="mailto:malika@matrixsync.app"><img align="center" src="./icons/gmail-dark.svg"  width="30" 
+alt="Linkledin"></a>
   
 
 
