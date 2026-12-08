@@ -22,13 +22,9 @@
 ### ☕ Então, vamos falar um pouco sobre mim!
 
 Sou estudante de Engenharia de Software, entusiasta da tecnologia e alguém que está constantemente explorando, aprendendo e colocando a mão na massa no mundo do desenvolvimento de software.
-
 Atualmente, estou direcionando meus estudos para **Java e desenvolvimento Back-end**, aprofundando meus conhecimentos em Programação Orientada a Objetos (POO), APIs, bancos de dados e boas práticas de programação.
-
 Minha rotina envolve transformar ideias em código, desenvolver projetos pessoais, encontrar soluções para problemas e, claro, enfrentar aqueles bugs que parecem surgir justamente quando tudo está funcionando (faz parte da jornada!).
-
 Gosto de entender como as coisas funcionam por trás das aplicações, experimentar novas possibilidades e transformar o conhecimento adquirido nos estudos em projetos práticos.
-
 Meu processo de aprendizado é basicamente assim: aprender algo novo → colocar em prática → encontrar um erro → pesquisar → corrigir → aprender mais um pouco → repetir até funcionar!
 
 🚀 **Meu objetivo é evoluir constantemente como desenvolvedor, conquistar minha primeira oportunidade na área de tecnologia e contribuir com soluções que façam a diferença.**
