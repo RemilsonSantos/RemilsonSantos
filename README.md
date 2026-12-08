@@ -15,6 +15,8 @@
 
 <h2 align="center">🚀 Sobre mim</h2>
 
+<img align="right" src="./assets/code.gif" width="280" alt="Astro Illustration"/>
+
 
 
 <p align="center">
