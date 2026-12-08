@@ -1,6 +1,3 @@
-## Ola Eu sou Remii! 👋
-
-<h1>Bem-vindos ao meu Perfil</h1>
 
 <div align="center">
   <img
@@ -9,6 +6,14 @@
     alt="Remilson Santos - Desenvolvedor em Formação"
   />
 </div>
+
+<h1 align="center">Olá 👋🏻, Eu sou Remii</h1>
+
+<h3 align="center">Desenvolvedor Iniciante </h3>
+
+<h4 align="center">Bem-vindos ao meu Perfil</h1>
+
+<h2 align="center">🚀 Sobre mim</h2>
 
 
 
