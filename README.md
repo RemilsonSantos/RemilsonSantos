@@ -2,6 +2,15 @@
 
 <h1>Bem-vindos ao meu Perfil</h1>
 
+<div align="center">
+  <img
+    src="./assets/banner.gif"
+    width="100%"
+    alt="Remilson Santos - Desenvolvedor em Formação"
+  />
+</div>
+
+
 
 <p align="center">
   <a href="https://skillicons.dev">
