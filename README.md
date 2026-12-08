@@ -38,24 +38,39 @@ Movido por curiosidade, dedicação, café e uma quantidade considerável de lin
 <br clear="right"/>
 
 <h2 align="center">🤝 Contatos </h2>
-
 <p align="center">
-<a href="https://www.linkedin.com/in/RemiilsonSantos"><img align="right" src="./icons/" 
-  width="280" 
-  alt="Codes Illustration"></a>
-<a href="https://www.instagram.com/malikashkl"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram"></a>
-<a href="https://dribbble.com/msync"><img src="https://img.shields.io/badge/dribbble-logo?style=for-the-badge&logo=dribbble&logoColor=white&color=%23ea64d9" alt="dribbble"></a>
-<a href="https://medium.com/@malsky"><img src="https://img.shields.io/badge/medium-logo?style=for-the-badge&logo=medium&logoColor=white&color=black" alt="medium"></a>
-<a href="mailto:malika@matrixsync.app"><img src="https://img.shields.io/badge/gmail-logo?style=for-the-badge&logo=gmail&logoColor=white&color=black" alt="email"></a>
-</p>
+<a href="https://www.linkedin.com/in/RemiilsonSantos"><img align="center" src="./icons/linkedin.png"  width="30" 
+  alt="Linkledin"></a>
+  <a href="href="mailto:fbsanttoz@gmail.com""><img align="center" src="./icons/gmail-dark.svg" 
+  width="30" 
+  alt="Linkledin"></a>
+  
+  
+
 
 <h2 align="center">💻 Tech Stack</h2>
 
 <p align="center">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
+<br><br>
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain-wordmark.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+<br><br>
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
+</p>
+
+
+<h2 align="center">Commit Activity</h2>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,mysql,git,github"/>
-  </a>
-  
+  <img src="https://raw.githubusercontent.com/icecoffie/icecoffie/output/pacman-contribution-graph-dark.svg" alt="pacman contribution graph">
 </p>
+
+
+
+
+
+
