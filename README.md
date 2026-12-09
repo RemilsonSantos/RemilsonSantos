@@ -13,7 +13,7 @@
 
 <h4 align="center">Bem-vindos ao meu Perfil</h1>
 
-<h2 align="center">🚀 Sobre mim</h2>
+<h2 align="center">👨🏽‍💻 Sobre mim</h2>
 
 <img align="right" src="./assets/code.gif" 
   width="280" 
@@ -27,7 +27,7 @@ Minha rotina envolve transformar ideias em código, desenvolver projetos pessoai
 Gosto de entender como as coisas funcionam por trás das aplicações, experimentar novas possibilidades e transformar o conhecimento adquirido nos estudos em projetos práticos.
 Meu processo de aprendizado é basicamente assim: aprender algo novo → colocar em prática → encontrar um erro → pesquisar → corrigir → aprender mais um pouco → repetir até funcionar!
 
-🚀 **Meu objetivo é evoluir constantemente como desenvolvedor, conquistar minha primeira oportunidade na área de tecnologia e contribuir com soluções que façam a diferença.**
+ **Meu objetivo é evoluir constantemente como desenvolvedor, conquistar minha primeira oportunidade na área de tecnologia e contribuir com soluções que façam a diferença.**
 
 Movido por curiosidade, dedicação, café e uma quantidade considerável de linhas de código. ☕
 
