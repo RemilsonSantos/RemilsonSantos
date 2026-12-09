@@ -37,9 +37,8 @@ Movido por curiosidade, dedicação, café e uma quantidade considerável de lin
 <p align="center">
 <a href="https://www.linkedin.com/in/remilson-santos"><img align="center" src="./icons/linkedin.png"  width="30" 
   alt="Linkledin"></a>
-<a href="mailto:fbsanttoz@gmail.com?subject=Oportunidade%20de%20Contato&body=Olá,%20Remilson!%0A%0AEncontrei%20seu%20perfil%20no%20GitHub%20e%20gostaria%20de%20conversar%20com%20você.%0A%0AAtenciosamente,">
-    Entre em contato
-</a><img align="center" src="./icons/gmail-dark.svg"  width="30" 
+</a>
+<a href="mailto:fbsanttoz@gmail.com?subject=Oportunidade%20de%20Contato&body=Olá,%20Remilson!%0A%0AEncontrei%20seu%20perfil%20no%20GitHub%20e%20gostaria%20de%20conversar%20com%20você.%0A%0AAtenciosamente,"><img align="center" src="./icons/gmail-dark.svg"  width="30" 
 alt="Linkledin"></a>
   
 
